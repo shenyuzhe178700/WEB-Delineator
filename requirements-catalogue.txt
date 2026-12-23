@@ -1,0 +1,3 @@
+# Only the new catalogue/selection layer; original modules retain their environments.
+geopandas>=0.14
+shapely>=2.0

@@ -1,0 +1,20 @@
+{
+  "version": "A3B2T3",
+  "profile_step_m": 100.0,
+  "land_persistence_m": 60.0,
+  "bank_search_m": 3000.0,
+  "route_waypoint_m": 400.0,
+  "route_margin_m": 250.0,
+  "maximum_route_snap_m": 100.0,
+  "mouth_window_min_m": 800.0,
+  "mouth_window_max_m": 2000.0,
+  "minimum_expansion": 1.35,
+  "e5": {
+    "station_step_m": 80,
+    "sample_step_m": 10,
+    "search_m": 3000,
+    "candidate_count": 12,
+    "continuity_weights": [0.4, 0.9],
+    "topology_search_limit": 64
+  }
+}

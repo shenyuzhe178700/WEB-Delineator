@@ -1,0 +1,12 @@
+numpy
+pandas
+geopandas>=1.0
+shapely>=2.1
+rasterio
+scipy
+scikit-image
+matplotlib
+earthengine-api
+google-auth
+requests
+pyfes

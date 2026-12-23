@@ -1,0 +1,6 @@
+# Local processing and tests. ArcPy and online services use separate environments.
+-r modules/bay/requirements.txt
+-r requirements-catalogue.txt
+-r requirements-spatial.txt
+pandas
+requests

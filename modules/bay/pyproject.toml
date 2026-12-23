@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bay-boundary-extractor"
+version = "2.2.1"
+description = "面向多种海湾形态的自动边界提取与求解器路由项目"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "scikit-image>=0.21",
+  "rasterio>=1.3",
+  "shapely>=2.0",
+  "geopandas>=0.14",
+  "pyproj>=3.5",
+  "pyshp>=2.3",
+  "matplotlib>=3.7",
+]
+
+[project.scripts]
+bay-boundary = "bay_boundary.cli:main"
+bay-headland = "bay_boundary.headland_cli:main"
+bay-multi-special = "bay_boundary.extras.cli:main"
+bay-boundary-batch = "bay_boundary.batch_cli:main"
+bay-boundary-temporal = "bay_boundary.temporal_cli:main"
+bay-boundary-workflow = "bay_boundary.workflow_cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"bay_boundary.solvers.vendor" = ["*.py"]
+"bay_boundary.temporal" = ["config/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

@@ -1,0 +1,11 @@
+{
+  "bay_name": "Example Bay",
+  "modules": {
+    "bay": "../modules/bay",
+    "catchment": "../modules/catchment",
+    "estuary": "../modules/estuary"
+  },
+  "catchment_config": "catchment.example.json",
+  "bay": {"input": "../data/composite.tif"},
+  "workflow": {"review_policy": "continue"}
+}

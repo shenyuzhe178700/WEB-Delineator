@@ -1,0 +1,6 @@
+{
+  "original": "run_three_layer_continuity.py",
+  "original_sha256": "a9089f9c738038671f185814b3b76566b0301d5939d25892dfa1620e61aa6e4e",
+  "sha256": "b8bd3f8e5ecc0df0bdf0813059f058a428554764ac2bffd77f537d136d683e17",
+  "changes": "Use portable default directories. The adapter stages inputs separately and retains original objects."
+}

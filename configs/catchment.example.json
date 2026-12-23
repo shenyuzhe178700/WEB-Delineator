@@ -1,0 +1,26 @@
+{
+  "bay_name": "Example Bay",
+  "water_polygon": null,
+  "output_root": "../outputs",
+  "sources": {
+    "hydrobasins": null,
+    "hydrorivers": null,
+    "coastline": null,
+    "standard_rivers": null,
+    "dem": null
+  },
+  "parameters": {
+    "WORK_EPSG": 0,
+    "STEP2_WATER_BUFFER_M": 2000,
+    "STEP3_COAST_SEARCH_M": 500.0,
+    "STEP4_RIVER_EXTEND_M": 2000.0,
+    "STEP5_RIVER_COVER_RATIO": 0.9,
+    "STEP7_BURN_DEPTH_M": 50.0,
+    "STEP8_COARSEN_FACTOR": 5,
+    "STEP8_SMALL_AREA_KM2": 0.2,
+    "STEP8_MIN_SHARED_BOUNDARY_M": 0.5,
+    "STEP9_COAST_RESTORE_M": 500.0,
+    "STEP10_COAST_BUFFER_M": 200.0,
+    "STEP10_BAY_SELECT_BUFFER_M": 2000.0
+  }
+}

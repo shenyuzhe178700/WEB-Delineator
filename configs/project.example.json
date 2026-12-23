@@ -1,0 +1,63 @@
+{
+  "version": "1.1.0",
+  "bay_name": "Example Bay",
+  "modules": {
+    "bay": "../modules/bay",
+    "catchment": "../modules/catchment",
+    "estuary": "../modules/estuary"
+  },
+  "environments": {
+    "arcgis_python": null,
+    "estuary_python": null,
+    "upper_python": null,
+    "bay_python": null,
+    "catalogue_python": null,
+    "spatial_python": null
+  },
+  "catchment_config": "catchment.example.json",
+  "resources": {
+    "dams": null,
+    "coastline": null,
+    "standard_rivers": null,
+    "fes_yaml": null
+  },
+  "workflow": {
+    "review_policy": "continue"
+  },
+  "gee": {
+    "project_id": null
+  },
+  "bay": {
+    "input": null,
+    "bbox": null,
+    "start": null,
+    "end": null,
+    "project": null,
+    "tide_source": null,
+    "temporal_config": null,
+    "boundary_config": null,
+    "scale": 20,
+    "mode": "coverage",
+    "transport": "drive-api"
+  },
+  "estuary": {
+    "mode": "online",
+    "upper_config": "upper.example.json",
+    "config": "../modules/estuary/config/a3b2t3.json",
+    "dams_enabled": true,
+    "dam_shp": null,
+    "upper_run": null,
+    "case_root": null
+  },
+  "river_selection": {
+    "order_field": "ORD_STRA",
+    "min_order": 3,
+    "mouth_proximity_m": 2000,
+    "description": "Keep main channels reaching Strahler order 3 or higher, including their upstream reaches."
+  },
+  "spatial": {
+    "enabled": true,
+    "tolerance_m": 100,
+    "max_gap_km2": 5
+  }
+}

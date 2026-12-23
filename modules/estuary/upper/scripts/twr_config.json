@@ -1,0 +1,77 @@
+{
+  "workspace_root": null,
+  "roi_root": "data/input/roi_shp",
+  "output_root": "data/output/TWR_bankwidth",
+  "segment_length_m": 500,
+  "segment_buffer_mode": "roi",
+  "segment_buffer_m": 1000,
+  "upper_transect_length_m": 2000,
+  "water_source": "sentinel2",
+  "analysis_upstream_km": null,
+  "reverse_mainstem": false,
+  "gee": {
+    "project_id": "",
+    "drive_folder": "GEE_TWR_Export",
+    "use_proxy": false,
+    "proxy_host": "127.0.0.1",
+    "proxy_port": 9910,
+    "start_date": "2014-01-01",
+    "end_date": "2026-12-31",
+    "cloud_cover_max": 70,
+    "export_scale_m": 20,
+    "task_poll_seconds": 30,
+    "drive_sync_wait_seconds": 30
+  },
+  "fes2022b": {
+    "enabled": true,
+    "fes_yaml": "",
+    "longitude_convention": "auto",
+    "bbox_half_width_deg": 1.0,
+    "tide_unit_scale": 0.01,
+    "default_time_step_minutes": 60,
+    "source": "FES2022b_ocean_tide_extrapolated"
+  },
+  "tide_matching": {
+    "nearest_tolerance_minutes": 90,
+    "high_tide_percentile": 0.75,
+    "low_tide_percentile": 0.25
+  },
+  "metrics": {
+    "min_high_obs": 8,
+    "min_low_obs": 8,
+    "min_total_obs_for_correlation": 16,
+    "strict_delta_a_norm": 0.08,
+    "strict_r_tide": 0.3,
+    "strict_s_repeat": 0.7,
+    "likely_delta_a_norm": 0.04,
+    "likely_r_tide": 0.2,
+    "likely_s_repeat": 0.6
+  },
+  "solver": {
+    "consecutive_fail_segments": 3,
+    "allow_insufficient_gap_segments": 1
+  },
+  "curve_test": {
+    "coverage_gates": [
+      70,
+      80,
+      90
+    ],
+    "min_observations": 100,
+    "min_common_dates": 50,
+    "downstream_window_km": 2.0,
+    "min_upstream_km": 4.0,
+    "first_weak_segments": 2,
+    "strong_r": 0.3,
+    "strong_delta_a_norm": 0.08,
+    "weak_r": 0.2,
+    "max_upstream_strong_fraction": 0.25,
+    "rolling_segments": 5
+  },
+  "dam_influence": {
+    "window_km": 1.0,
+    "near_tolerance_km": 0.75,
+    "downstream_strong_min_fraction": 0.5,
+    "upstream_tide_min_fraction": 0.34
+  }
+}

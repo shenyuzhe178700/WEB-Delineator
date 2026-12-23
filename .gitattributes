@@ -1,0 +1,9 @@
+* text=auto
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+# Keep the byte representation used by the recorded solver hashes.
+modules/bay/src/bay_boundary/solvers/vendor/*.py -text
+modules/estuary/t3/*.py -text
+vendor/three_layer_continuity.py -text
