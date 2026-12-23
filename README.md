@@ -124,3 +124,11 @@ If no river meets the threshold, the workflow skips estuary extraction. With `wo
 Use the paths recorded in the run status after retries. Inspect flagged geometries before spatial aggregation. Internal checks cover execution and geometry. Independent accuracy assessment requires reference data.
 
 The optional [validation utility](validation_metrics.py) compares polygons against reference data. The [sensitivity utility](prepare_sensitivity.py) writes configurations for one-factor-at-a-time experiments. Run either script with `--help` for its arguments.
+
+## License
+
+WEB-Delineator is released under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Yuzhe Shen.
+
+External datasets, model files and third-party software are subject to their own license terms.
